@@ -21,6 +21,7 @@
 <div class="bg-glow glow-a"></div>
 <div class="bg-glow glow-b"></div>
 
+<!-- NAVBAR -->
 <header class="nav-wrap">
 
 <a class="logo" href="#home">
@@ -31,6 +32,8 @@ AI<span>WORLD</span>
 <nav>
 <a href="#tools">Discover</a>
 <a href="#studio">Studio</a>
+<a href="#ai-image-generator">AI Image</a>
+<a href="#video-studio">AI Video</a>
 <a href="#about">About</a>
 </nav>
 
@@ -44,8 +47,7 @@ Launch workspace <b>↗</b>
 
 <main>
 
-<!-- HERO SECTION -->
-
+<!-- HERO -->
 <section class="hero" id="home">
 
 <div class="hero-copy">
@@ -83,9 +85,10 @@ Explore AI tools <b>→</b>
 
 <div class="hero-art">
 
+<!-- Robot is in the main folder -->
 <img src="./hero-robot.jpg"
 alt="AI WORLD 3D Robot"
-style="width:100%;height:auto;object-fit:contain;">
+onerror="this.alt='Robot image could not load';">
 
 <div class="floating-label label-top">
 ✧ AI CREATIVE ENGINE
@@ -101,7 +104,6 @@ IDEAS IN MOTION
 </section>
 
 <!-- STATS -->
-
 <section class="stats">
 
 <div>
@@ -122,7 +124,6 @@ IDEAS IN MOTION
 </section>
 
 <!-- AI TOOLS -->
-
 <section class="tools-section" id="tools">
 
 <div class="section-top">
@@ -141,6 +142,7 @@ Let your creativity take over.
 
 <div class="tool-grid">
 
+<!-- CHAT -->
 <button class="tool-card" data-tool="chat">
 
 <img src="assets/chat-3d.jpg" alt="3D AI Chat">
@@ -148,11 +150,12 @@ Let your creativity take over.
 <div class="tool-card-body">
 <div class="card-meta">THINK · LEARN · EXPLORE</div>
 <h3>AI Chat <span>↗</span></h3>
-<p>Ask questions, discover answers and brainstorm with an assistant.</p>
+<p>Ask questions, discover answers and brainstorm with AI.</p>
 </div>
 
 </button>
 
+<!-- IMAGE -->
 <button class="tool-card" data-tool="image">
 
 <img src="assets/image-3d.jpg" alt="3D AI Image">
@@ -165,6 +168,7 @@ Let your creativity take over.
 
 </button>
 
+<!-- VIDEO -->
 <button class="tool-card" data-tool="video">
 
 <img src="assets/video-3d.jpg" alt="3D AI Video">
@@ -177,6 +181,7 @@ Let your creativity take over.
 
 </button>
 
+<!-- VOICE -->
 <button class="tool-card" data-tool="voice">
 
 <img src="assets/voice-3d.jpg" alt="3D AI Voice">
@@ -189,6 +194,7 @@ Let your creativity take over.
 
 </button>
 
+<!-- WRITER -->
 <button class="tool-card" data-tool="writer">
 
 <img src="assets/writer-3d.jpg" alt="3D AI Writer">
@@ -205,8 +211,7 @@ Let your creativity take over.
 
 </section>
 
-<!-- STUDIO -->
-
+<!-- MAIN STUDIO -->
 <section class="studio" id="studio">
 
 <div class="studio-heading">
@@ -233,13 +238,15 @@ Let your creativity take over.
 What would you like to create today?
 </label>
 
-<textarea id="prompt" rows="4"
+<textarea
+id="prompt"
+rows="4"
 placeholder="Describe your idea here..."></textarea>
 
 <div class="studio-footer">
 
 <span id="tool-hint">
-Choose a tool or type an idea to get started.
+Choose a tool above or type an idea.
 </span>
 
 <button class="button-primary" id="run-btn">
@@ -257,7 +264,6 @@ Create with AI <b>→</b>
 </section>
 
 <!-- AI IMAGE GENERATOR -->
-
 <section id="ai-image-generator" class="image-generator">
 
 <div class="eyebrow">CREATE VISUALS WITH AI</div>
@@ -266,7 +272,8 @@ Create with AI <b>→</b>
 
 <p>Create amazing images with AI.</p>
 
-<textarea id="imagePrompt"
+<textarea
+id="imagePrompt"
 placeholder="Describe the image you want to create..."></textarea>
 
 <button class="button-primary" onclick="generateAIImage()">
@@ -279,8 +286,7 @@ Your AI image will appear here.
 
 </section>
 
-<!-- AI VIDEO STUDIO -->
-
+<!-- VIDEO STUDIO -->
 <section id="video-studio" class="image-generator">
 
 <div class="eyebrow">CREATE YOUR NEXT STORY</div>
@@ -289,7 +295,8 @@ Your AI image will appear here.
 
 <p>Create cinematic video storyboards with AI.</p>
 
-<textarea id="videoPrompt"
+<textarea
+id="videoPrompt"
 placeholder="Describe your video story..."></textarea>
 
 <div class="video-options">
@@ -324,7 +331,6 @@ Your video storyboard will appear here.
 </section>
 
 <!-- ABOUT -->
-
 <section class="about" id="about">
 
 <div class="about-orb">
@@ -357,7 +363,6 @@ Explore the toolkit <b>→</b>
 </main>
 
 <!-- FOOTER -->
-
 <footer>
 
 <a class="logo" href="#home">
