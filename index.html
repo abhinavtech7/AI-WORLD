@@ -10,7 +10,6 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
@@ -22,360 +21,220 @@
 <div class="bg-glow glow-b"></div>
 
 <header class="nav-wrap">
+  <a class="logo" href="#home">
+    <span class="logo-icon">✦</span>
+    AI<span>WORLD</span>
+  </a>
 
-<a class="logo" href="#">
-<span class="logo-icon">✦</span>
-AI<span>WORLD</span>
-</a>
+  <nav>
+    <a href="#tools">Discover</a>
+    <a href="#studio">Studio</a>
+    <a href="#about">About</a>
+  </nav>
 
-<nav>
-<a href="#tools">Discover</a>
-<a href="#studio">Studio</a>
-<a href="#about">About</a>
-</nav>
+  <a class="nav-button" href="#tools">
+    Launch workspace <b>↗</b>
+  </a>
 
-<a class="nav-button" href="#tools">
-Launch workspace <b>↗</b>
-</a>
-
-<button class="menu-toggle" aria-label="Open menu">☰</button>
-
+  <button class="menu-toggle" aria-label="Open menu">☰</button>
 </header>
 
 <main>
 
 <!-- HERO SECTION -->
-
 <section class="hero" id="home">
 
-<div class="hero-copy">
+  <div class="hero-copy">
+    <div class="eyebrow">
+      <i></i> THE NEXT GENERATION CREATIVE STUDIO
+    </div>
 
-<div class="eyebrow">
-<i></i> THE NEXT GENERATION CREATIVE STUDIO
-</div>
+    <h1>
+      Your imagination.<br>
+      <span>Powered by AI.</span>
+    </h1>
 
-<h1>
-Your imagination.<br>
-<span>Powered by AI.</span>
-</h1>
+    <p class="lead">
+      Create stunning visuals, explore ideas, shape videos and bring your words to life — all from one beautiful workspace.
+    </p>
 
-<p class="lead">
-Create stunning visuals, explore ideas, shape videos and bring your words to life — all from one beautiful workspace.
-</p>
+    <div class="hero-buttons">
+      <a class="button-primary" href="#tools">
+        Explore AI tools <b>→</b>
+      </a>
 
-<div class="hero-buttons">
+      <a class="button-quiet" href="#studio">
+        <span>▶</span> Try the demo
+      </a>
+    </div>
 
-<a class="button-primary" href="#tools">
-Explore AI tools <b>→</b>
-</a>
+    <div class="trust-line">
+      <span>✦</span> ONE PLACE. ENDLESS POSSIBILITIES.
+    </div>
+  </div>
 
-<a class="button-quiet" href="#studio">
-<span>▶</span> Try the demo
-</a>
+  <div class="hero-art">
+    <img src="assets/hero-robot.jpg" alt="AI WORLD 3D Robot">
 
-</div>
+    <div class="floating-label label-top">
+      ✧ AI CREATIVE ENGINE
+    </div>
 
-<div class="trust-line">
-<span>✦</span> ONE PLACE. ENDLESS POSSIBILITIES.
-</div>
-
-</div>
-
-<div class="hero-art">
-
-<img src="assets/hero-robot.jpg"
-alt="3D AI Robot">
-
-<div class="floating-label label-top">
-✧ AI CREATIVE ENGINE
-</div>
-
-<div class="floating-label label-bottom">
-<span class="live-dot"></span>
-IDEAS IN MOTION
-</div>
-
-</div>
+    <div class="floating-label label-bottom">
+      <span class="live-dot"></span>
+      IDEAS IN MOTION
+    </div>
+  </div>
 
 </section>
 
 <!-- STATS -->
-
 <section class="stats">
-
-<div>
-<b>05</b>
-<span>Creative tool spaces</span>
-</div>
-
-<div>
-<b>01</b>
-<span>Unified workspace</span>
-</div>
-
-<div>
-<b>∞</b>
-<span>Ideas to explore</span>
-</div>
-
+  <div><b>05</b><span>Creative tool spaces</span></div>
+  <div><b>01</b><span>Unified workspace</span></div>
+  <div><b>∞</b><span>Ideas to explore</span></div>
 </section>
 
 <!-- AI TOOLS -->
-
 <section class="tools-section" id="tools">
 
-<div class="section-top">
+  <div class="section-top">
+    <div>
+      <div class="eyebrow">YOUR CREATIVE TOOLKIT</div>
+      <h2>Make something <span>amazing.</span></h2>
+    </div>
 
-<div>
-<div class="eyebrow">YOUR CREATIVE TOOLKIT</div>
-<h2>Make something <span>amazing.</span></h2>
-</div>
+    <p>
+      Pick a tool. Start with an idea.<br>
+      Let your creativity take over.
+    </p>
+  </div>
 
-<p>
-Pick a tool. Start with an idea.<br>
-Let your creativity take over.
-</p>
+  <div class="tool-grid">
 
-</div>
+    <button class="tool-card" data-tool="chat">
+      <img src="assets/chat-3d.jpg" alt="AI Chat">
+      <div class="tool-card-body">
+        <div class="card-meta">THINK · LEARN · EXPLORE</div>
+        <h3>AI Chat <span>↗</span></h3>
+        <p>Ask questions, discover answers and brainstorm with an assistant.</p>
+      </div>
+    </button>
 
-<div class="tool-grid">
+    <button class="tool-card" data-tool="image">
+      <img src="assets/image-3d.jpg" alt="AI Image">
+      <div class="tool-card-body">
+        <div class="card-meta">IMAGINE · GENERATE</div>
+        <h3>AI Image <span>↗</span></h3>
+        <p>Turn your imagination into amazing AI artwork.</p>
+      </div>
+    </button>
 
-<!-- AI CHAT -->
+    <button class="tool-card" data-tool="video">
+      <img src="assets/video-3d.jpg" alt="AI Video">
+      <div class="tool-card-body">
+        <div class="card-meta">SCENE · STORY · MOTION</div>
+        <h3>AI Video <span>↗</span></h3>
+        <p>Build creative scenes and video storyboards.</p>
+      </div>
+    </button>
 
-<button class="tool-card" data-tool="chat">
+    <button class="tool-card" data-tool="voice">
+      <img src="assets/voice-3d.jpg" alt="AI Voice">
+      <div class="tool-card-body">
+        <div class="card-meta">SPEAK · LISTEN</div>
+        <h3>AI Voice <span>↗</span></h3>
+        <p>Prepare voiceovers and narration scripts.</p>
+      </div>
+    </button>
 
-<img src="assets/chat-3d.jpg"
-alt="3D AI Chat">
+    <button class="tool-card" data-tool="writer">
+      <img src="assets/writer-3d.jpg" alt="AI Writer">
+      <div class="tool-card-body">
+        <div class="card-meta">WRITE · CREATE · SHARE</div>
+        <h3>AI Writer <span>↗</span></h3>
+        <p>Create stories, captions and descriptions.</p>
+      </div>
+    </button>
 
-<div class="tool-card-body">
-
-<div class="card-meta">THINK · LEARN · EXPLORE</div>
-
-<h3>AI Chat <span>↗</span></h3>
-
-<p>
-Ask questions, discover answers and brainstorm with an assistant.
-</p>
-
-</div>
-</button>
-
-<!-- AI IMAGE -->
-
-<button class="tool-card" data-tool="image">
-
-<img src="assets/image-3d.jpg"
-alt="3D AI Image">
-
-<div class="tool-card-body">
-
-<div class="card-meta">IMAGINE · GENERATE</div>
-
-<h3>AI Image <span>↗</span></h3>
-
-<p>
-Turn a text idea into a detailed image prompt and artwork concept.
-</p>
-
-</div>
-</button>
-
-<!-- AI VIDEO -->
-
-<button class="tool-card" data-tool="video">
-
-<img src="assets/video-3d.jpg"
-alt="3D AI Video">
-
-<div class="tool-card-body">
-
-<div class="card-meta">SCENE · STORY · MOTION</div>
-
-<h3>AI Video <span>↗</span></h3>
-
-<p>
-Build scene ideas and prompts for your next video creation.
-</p>
-
-</div>
-</button>
-
-<!-- AI VOICE -->
-
-<button class="tool-card" data-tool="voice">
-
-<img src="assets/voice-3d.jpg"
-alt="3D AI Voice">
-
-<div class="tool-card-body">
-
-<div class="card-meta">SPEAK · LISTEN</div>
-
-<h3>AI Voice <span>↗</span></h3>
-
-<p>
-Prepare voiceovers, narration and text-to-speech scripts.
-</p>
-
-</div>
-</button>
-
-<!-- AI WRITER -->
-
-<button class="tool-card" data-tool="writer">
-
-<img src="assets/writer-3d.jpg"
-alt="3D AI Writer">
-
-<div class="tool-card-body">
-
-<div class="card-meta">WRITE · CREATE · SHARE</div>
-
-<h3>AI Writer <span>↗</span></h3>
-
-<p>
-Shape stories, captions, descriptions and fresh content ideas.
-</p>
-
-</div>
-</button>
-
-</div>
-
+  </div>
 </section>
 
-<!-- STUDIO -->
-
+<!-- MAIN STUDIO -->
 <section class="studio" id="studio">
 
-<div class="studio-heading">
+  <div class="studio-heading">
+    <div>
+      <div class="eyebrow">QUICK CREATION SPACE</div>
+      <h2 id="workspace-title">Start with an idea.</h2>
+    </div>
 
-<div>
-<div class="eyebrow">QUICK CREATION SPACE</div>
-<h2 id="workspace-title">Start with an idea.</h2>
-</div>
+    <span class="demo-badge">
+      <i></i> INTERACTIVE STUDIO
+    </span>
+  </div>
 
-<span class="demo-badge">
-<i></i> INTERACTIVE DEMO
-</span>
+  <div class="studio-panel">
 
-</div>
+    <div class="studio-tabs">
+      <span class="active">✦ Prompt studio</span>
+      <span>AI WORLD workspace</span>
+    </div>
 
-<div class="studio-panel">
+    <label for="prompt" id="prompt-label">
+      What would you like to create today?
+    </label>
 
-<div class="studio-tabs">
-<span class="active">✦ Prompt studio</span>
-<span>AI WORLD workspace</span>
-</div>
+    <textarea id="prompt" rows="4"
+      placeholder="Describe your idea here..."></textarea>
 
-<label for="prompt" id="prompt-label">
-What would you like to create today?
-</label>
+    <div class="studio-footer">
+      <span id="tool-hint">Choose a tool or type an idea.</span>
 
-<textarea
-id="prompt"
-rows="4"
-placeholder="Describe your idea here..."></textarea>
+      <button class="button-primary" id="run-btn">
+        Create with AI <b>→</b>
+      </button>
+    </div>
 
-<div class="studio-footer">
+    <div class="result" id="result" aria-live="polite">
+      <span>✧</span> Your creative result will appear here.
+    </div>
 
-<span id="tool-hint">
-Choose a tool above or type an idea to get started.
-</span>
-
-<button class="button-primary" id="run-btn">
-Create with AI <b>→</b>
-</button>
-
-</div>
-
-<div class="result" id="result" aria-live="polite">
-<span>✧</span> Your creative result will appear here.
-</div>
-
-</div>
-
-<p class="disclaimer">
-<b>Demo note:</b> This starter site includes interactive prompt previews. Live AI generation requires connecting secure AI provider APIs through a backend.
-</p>
-
+  </div>
 </section>
 
-<!-- ABOUT -->
-
-<section class="about" id="about">
-
-<div class="about-orb">
-✦
-</div>
-
-<div>
-
-<div class="eyebrow">
-WELCOME TO A NEW WAY TO CREATE
-</div>
-
-<h2>
-Big ideas need<br>
-<span>no boundaries.</span>
-</h2>
-
-<p>
-AI WORLD brings your favourite creative AI experiences together in one place. This is your starting point — built to grow with your imagination.
-</p>
-
-<a href="#tools" class="button-quiet">
-Explore the toolkit <b>→</b>
-</a>
-
-</div>
-
-</section>
-
-</main>
-
-<!-- FOOTER -->
-
-<footer>
-
-<a class="logo" href="#">
-<span class="logo-icon">✦</span>
-AI<span>WORLD</span>
-</a>
-
-<span>
-© <span id="year"></span> AI WORLD · CREATE BEYOND LIMITS
-</span>
-
-<a href="#home">Back to top ↑</a>
-
-</footer>
-
-<script src="script.js"></script>
+<!-- AI IMAGE GENERATOR -->
 <section id="ai-image-generator" class="image-generator">
+
+  <div class="eyebrow">CREATE VISUALS WITH AI</div>
   <h2>✨ AI Image Generator</h2>
-  <p>Create amazing images with AI</p>
+  <p>Turn your imagination into images.</p>
 
   <textarea id="imagePrompt"
     placeholder="Describe the image you want to create..."></textarea>
 
-  <button onclick="generateAIImage()">
+  <button class="button-primary" onclick="generateAIImage()">
     Generate Image ✨
   </button>
 
   <div id="imageResult">
     Your AI image will appear here.
   </div>
+
 </section>
 
+<!-- AI VIDEO STUDIO -->
 <section id="video-studio" class="image-generator">
+
+  <div class="eyebrow">CREATE YOUR NEXT STORY</div>
   <h2>🎬 AI WORLD VIDEO STUDIO</h2>
-  <p>Create cinematic video storyboards with AI</p>
+  <p>Create cinematic video storyboards with AI.</p>
 
   <textarea id="videoPrompt"
     placeholder="Describe your video story..."></textarea>
 
   <div class="video-options">
+
     <label for="videoStyle">Video Style</label>
     <select id="videoStyle">
       <option value="Cinematic 3D">Cinematic 3D</option>
@@ -390,20 +249,63 @@ AI<span>WORLD</span>
       <option value="16:9 landscape">16:9 YouTube</option>
       <option value="1:1 square">1:1 Square</option>
     </select>
+
   </div>
 
-  <button onclick="generateVideoPlan()">
+  <button class="button-primary" onclick="generateVideoPlan()">
     ✨ Generate Video Storyboard
   </button>
 
   <div id="videoResult">
     Your video storyboard will appear here.
   </div>
+
 </section>
-<div style="text-align:center; padding:30px;">
-  <img src="hero-robot.jpg"
-       alt="AI WORLD 3D Robot"
-       style="width:280px; max-width:90%; height:auto;">
-</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+  <div class="about-orb">✦</div>
+
+  <div>
+    <div class="eyebrow">WELCOME TO A NEW WAY TO CREATE</div>
+
+    <h2>
+      Big ideas need<br>
+      <span>no boundaries.</span>
+    </h2>
+
+    <p>
+      AI WORLD brings creative AI experiences together in one place.
+      Explore ideas, create artwork and build something amazing.
+    </p>
+
+    <a href="#tools" class="button-quiet">
+      Explore the toolkit <b>→</b>
+    </a>
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+  <a class="logo" href="#home">
+    <span class="logo-icon">✦</span>
+    AI<span>WORLD</span>
+  </a>
+
+  <span>
+    © <span id="year"></span> AI WORLD · CREATE BEYOND LIMITS
+  </span>
+
+  <a href="#home">Back to top ↑</a>
+
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
