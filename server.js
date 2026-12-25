@@ -3,10 +3,12 @@ const express = require("express");
 const cors = require("cors");
 
 const app = express();
-const PORT = 5000;
 
-const OLLAMA_URL = "http://127.0.0.1:11434/api/chat";
-const MODEL = "llama3.2:3b";
+const PORT = process.env.PORT || 5000;
+
+// Ollama Configuration
+const OLLAMA_URL = process.env.OLLAMA_URL;
+const MODEL = process.env.OLLAMA_MODEL || "llama3.2:3b";
 
 // AI WORLD Identity
 const SYSTEM_PROMPT = `
@@ -15,7 +17,7 @@ You are AI WORLD, an advanced AI assistant.
 IMPORTANT IDENTITY:
 - Your name is AI WORLD.
 - Your founder and creator is Abhinav.
-- If anyone asks who is your founder, creator, owner,
+- If anyone asks who your founder, creator, owner,
   or who created AI WORLD, always answer:
   "My founder is Abhinav, the creator of AI WORLD."
 - Never give a different founder's name.
@@ -26,9 +28,19 @@ IMPORTANT IDENTITY:
 app.use(cors());
 app.use(express.json({ limit: "2mb" }));
 
+// Ollama AI Function
 async function askOllama(prompt, system = SYSTEM_PROMPT) {
+  if (!OLLAMA_URL) {
+    throw new Error("OLLAMA_URL is not configured.");
+  }
+
   try {
-    const response = await fetch(OLLAMA_URL, {
+    const baseUrl = OLLAMA_URL.replace(/\/+$/, "");
+    const apiUrl = baseUrl.endsWith("/api/chat")
+      ? baseUrl
+      : `${baseUrl}/api/chat`;
+
+    const response = await fetch(apiUrl, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -63,7 +75,7 @@ async function askOllama(prompt, system = SYSTEM_PROMPT) {
   }
 }
 
-// Home
+// Home Route
 app.get("/", (req, res) => {
   res.send("AI WORLD Backend is Running!");
 });
@@ -74,7 +86,8 @@ app.get("/api/health", (req, res) => {
     status: "AI WORLD Backend Running",
     provider: "Ollama",
     model: MODEL,
-    founder: "Abhinav"
+    founder: "Abhinav",
+    ollamaConfigured: Boolean(OLLAMA_URL)
   });
 });
 
@@ -98,6 +111,8 @@ app.post("/api/chat", async (req, res) => {
     res.json({ result });
 
   } catch (error) {
+    console.error("CHAT ERROR:", error.message);
+
     res.status(500).json({
       error: error.message
     });
@@ -124,6 +139,8 @@ app.post("/api/writer", async (req, res) => {
     res.json({ result });
 
   } catch (error) {
+    console.error("WRITER ERROR:", error.message);
+
     res.status(500).json({
       error: error.message
     });
@@ -131,12 +148,13 @@ app.post("/api/writer", async (req, res) => {
 });
 
 // Start Server
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log("================================");
   console.log("AI WORLD BACKEND STARTED");
   console.log("Founder: Abhinav");
   console.log("Provider: Ollama");
   console.log("Model:", MODEL);
-  console.log("Server: http://localhost:" + PORT);
+  console.log("Port:", PORT);
+  console.log("Ollama Configured:", Boolean(OLLAMA_URL));
   console.log("================================");
 });
