@@ -1,5 +1,5 @@
 
-const API = "http://localhost:5000";
+const API = "https://ai-world-3vs7.onrender.com";
 
 const IMAGE_API =
   "https://fancy-haze-f676.abhinavpatelpatel32.workers.dev/";
@@ -280,7 +280,6 @@ async function runTool() {
   }
 }
 
-// Separate Image Generator section
 async function generateAIImage() {
   const prompt = $("imagePrompt")?.value.trim();
   const result = $("imageResult");
